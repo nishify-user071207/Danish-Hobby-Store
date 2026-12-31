@@ -26,6 +26,16 @@ A mobile-friendly Gunpla online shop built with **Python (Flask)**, **SQLite**, 
 
 ---
 
+## Live Demo (GitHub Pages)
+
+This repository includes **two** ways to run **Danish Hobby Store**:
+
+1. **GitHub Pages (`index.html`)** — Ready for `https://<your-username>.github.io/Danish-Hobby-Store/`!
+   - Works purely in the browser (using `localStorage` for demo cart, wishlist, sandbox orders, alerts, and admin preview).
+   - Enable in GitHub: **Settings → Pages → Branch: `main`, Folder: `/ (root)` → Save**.
+   - *(Note: `.nojekyll` is already included so GitHub Pages serves every asset directly.)*
+2. **Full Python / Flask Backend (`app.py`)** — Includes real SQLite database, salted `scrypt` password hashing, server-side stock/price checks, CSRF tokens, validated photo uploads, and HMAC-SHA256 payment webhook verification.
+
 ## How to Run Locally (Windows)
 
 1. Open PowerShell inside the `danish-hobby-store` folder:

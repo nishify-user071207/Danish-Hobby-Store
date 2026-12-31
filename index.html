@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danish Hobby Store · Malaysia Gunpla Demo</title>
+  <meta name="description" content="Danish Hobby Store — Malaysia Gunpla shop demo (educational project, not a real store).">
+  <link rel="stylesheet" href="static/css/style.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("dhs-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+</head>
+<body>
+  <div class="demo-strip">
+    <strong>Educational Demo Project</strong> — Not a real store. Demo RM prices &amp; stock. Payments run in <strong>SANDBOX mode only</strong>.
+    <span style="opacity:0.85;">(GitHub Pages browser demo · full Python/Flask backend included in repo)</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">DH</span>
+        <span>
+          Danish Hobby Store
+          <span class="brand-sub">Malaysia Gunpla Demo</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="desktopNav" aria-label="Primary"></nav>
+
+      <div class="header-actions" id="headerActions"></div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile menu"></nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div id="flashContainer" class="flash-stack" role="status" aria-live="polite"></div>
+      <div id="appRoot"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="color: var(--text); font-size: 0.98rem;">Danish Hobby Store</strong>
+          <p style="margin: 6px 0 0;">
+            Gunpla catalog featuring the <em>Gundam Build Fighters</em> lineup across HG, RG, and MG grades.
+            Demo shipping: RM 8.00 (West MY) / RM 15.00 (East MY), free over RM 300.00.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#/">Catalog</a>
+          <a href="#/cart">Cart</a>
+          <a href="#/track">Track Order</a>
+          <a href="#/credits">Image Credits</a>
+          <a href="#/admin">Admin</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="edu-badge">Educational project, not a real store</span>
+        <span>All RM prices &amp; stock are demo data. Sandbox payments only. Images credited on <a href="#/credits" class="text-link">Image Credits</a>.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="static/js/kits-data.js"></script>
+  <script src="static/js/gh-pages-app.js"></script>
+</body>
+</html>
