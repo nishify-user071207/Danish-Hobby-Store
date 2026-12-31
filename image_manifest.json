@@ -1,0 +1,374 @@
+{
+  "HGBF-001": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/8/8f/HGBF-Build-Strike-Gundam-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20171016045851",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_GAT-X105B/FP_Build_Strike_Gundam_Full_Package",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "GAT-X105B/FP Build Strike Gundam Full Package"
+  },
+  "HGBF-002": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/6/6b/HGBF-Zaku-Amazing-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20171016051951",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_MS-06R-AB_Zaku_Amazing",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "MS-06R-AB Zaku Amazing"
+  },
+  "HGBF-003": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/0/0f/HGBF-Gundam-X-Maoh-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20171016055011",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_GX-9999_Gundam_X_Maoh",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "GX-9999 Gundam X Maoh"
+  },
+  "HGBF-004": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/1/1e/HGBF_Build_Gundam_Mk._II_box.jpg/revision/latest?cb=20201007001915",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_RX-178B_Build_Gundam_Mk-II",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "RX-178B Build Gundam Mk-II"
+  },
+  "HGBF-005": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/4/46/Bf05.jpg/revision/latest?cb=20191229231739",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_KUMA-03_Beargguy_III",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "KUMA-03 Beargguy III"
+  },
+  "HGBF-006": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/e/e7/HGBF-Wing-Gundam-Fenice-boxart.jpg/revision/latest?cb=20260521033727",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_XXXG-01Wf_Wing_Gundam_Fenice",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "XXXG-01Wf Wing Gundam Fenice"
+  },
+  "HGBF-007": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/6/6f/HGBF-Sengoku-Astray-Gundam-boxart.jpg/revision/latest?cb=20260521033736",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_%E4%BE%8D%E3%83%8E%E5%BC%90_Sengoku_Astray_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "侍ノ弐 Sengoku Astray Gundam"
+  },
+  "HGBF-008": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/5/59/HGBF-Kampfer-Amazing-boxart.jpg/revision/latest?cb=20260521034321",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_PPMS-18E_K%C3%A4mpfer_Amazing",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "PPMS-18E Kämpfer Amazing"
+  },
+  "HGBF-009": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/b/b1/HGBF-Star-Build-Strike-Gundam-Plavsky-Wing-box.jpg/revision/latest?cb=20200430025459",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_GAT-X105B/ST_Star_Build_Strike_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "GAT-X105B/ST Star Build Strike Gundam Plavsky Wing"
+  },
+  "HGBF-010": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/e/e2/HGBF-GM-Sniper-K9-boxart.jpg/revision/latest?cb=20260521034806",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_RGM-79K9_GM_Sniper_K9",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "RGM-79K9 GM Sniper K9"
+  },
+  "HGBF-011": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/f/f9/HGBF-Qubeley-Papillon-boxart.jpg/revision/latest?cb=20260521035008",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_NMX-004_Qubeley_Papillon",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "NMX-004 Qubeley Papillon"
+  },
+  "HGBF-012": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/d/d7/HGBF-Miss-Sazabi-boxart.jpg/revision/latest?cb=20260521035132",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_AC-01_Miss_Sazabi",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "AC-01 Miss Sazabi"
+  },
+  "HGBF-013": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/e/e1/HGBF-Gundam-Exia-Dark-Matter-box.jpg/revision/latest/scale-to-width-down/800?cb=20190205121659",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_PPGN-001_Gundam_Exia_Dark_Matter",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "PPGN-001 Gundam Exia Dark Matter"
+  },
+  "HGBF-014": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/4/42/HGBF-Crossbone-Gundam-Maoh-box.jpg/revision/latest/scale-to-width-down/800?cb=20180220063442",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_XM-X9999_Crossbone_Gundam_Maoh",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "XM-X9999 Crossbone Gundam Maoh"
+  },
+  "HGBF-015": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/5/58/HGBF-Gouf-R35-boxart.jpg/revision/latest?cb=20260521035428",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_MS-07R-35_Gouf_R35",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "MS-07R-35 Gouf R35"
+  },
+  "HGBF-016": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/e/e0/HGBF-Gundam-Amazing-Exia-box.jpg/revision/latest/scale-to-width-down/800?cb=20211015080104",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_PPGN-001_Gundam_Amazing_Exia",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "PPGN-001 Gundam Amazing Exia"
+  },
+  "HGBF-017": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/4/4e/HGBF-Gundam-Fenice-Rinascita-boxart.jpg/revision/latest?cb=20260521035644",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_XXXG-01Wfr_Gundam_Fenice_Rinascita",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "XXXG-01Wfr Gundam Fenice Rinascita"
+  },
+  "HGBF-018": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/3/3c/HGBF_Build_Burning_Gundam_box.jpg/revision/latest/scale-to-width-down/800?cb=20200822022431",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_BG-011B_Build_Burning_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "BG-011B Build Burning Gundam"
+  },
+  "HGBF-019": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/5/58/HGBF-Powered-GM-Cardigan-boxart.jpg/revision/latest?cb=20260521035920",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_RGM-237C_Powered_GM_Cardigan",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "RGM-237C Powered GM Cardigan"
+  },
+  "HGBF-020": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/b/b0/HGBF-Lightning-Gundam-boxart.jpg/revision/latest?cb=20260521040113",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_LGZ-91_Lightning_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "LGZ-91 Lightning Gundam"
+  },
+  "HGBF-021": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/c/c5/HGBF-Gundam-Ez-SR-boxart.jpg/revision/latest?cb=20260521040244",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_Gundam_Ez-SR",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "Gundam Ez-SR"
+  },
+  "HGBF-022": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/6/6d/HGBF_Beargguy_F_box.jpg/revision/latest/scale-to-width-down/800?cb=20200820031831",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_KUMA-F_Beargguy_F",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "KUMA-F Beargguy F"
+  },
+  "HGBF-023": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/a/af/SDBF-Winning-Gundam-boxart.jpg/revision/latest?cb=20260521040524",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_SD-237_Winning_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "SD-237 Winning Gundam"
+  },
+  "HGBF-024": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/a/a6/HGBF_R-Gyagya_box.jpg/revision/latest/scale-to-width-down/800?cb=20200817010518",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_AMX-104GG_R-Gyagya",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "AMX-104GG R-Gyagya"
+  },
+  "HGBF-025": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/3/3a/HGBF-Mega-Shiki-boxart.jpg/revision/latest?cb=20260521040751",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_MSN-001M_Mega-Shiki",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "MSN-001M Mega-Shiki"
+  },
+  "HGBF-026": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/8/8f/HGBF-Gundam-Amazing-Red-Warrior-box.jpg/revision/latest/scale-to-width-down/800?cb=20180222063814",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_PF-78-3A_Gundam_Amazing_Red_Warrior",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "PF-78-3A Gundam Amazing Red Warrior"
+  },
+  "HGBF-027": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/d/d0/HGBF-Hi-Mock-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521042218",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_Hi-Mock",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "Hi-Mock"
+  },
+  "HGBF-028": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/5/59/HGBF_Try_Burning_Gundam_box.jpg/revision/latest/scale-to-width-down/800?cb=20200823072942",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_TBG-011B_Try_Burning_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "TBG-011B Try Burning Gundam"
+  },
+  "HGBF-029": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/5/52/HGBF-Hi-v-Gundam-Vrabe-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521042444",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_RX-93-%CE%BD2V_Hi-%CE%BD_Gundam_Vrabe",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "RX-93-ν2V Hi-ν Gundam Vrabe"
+  },
+  "HGBF-030": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/8/82/SDBF-Star-Winning-Gundam-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521042828",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_SD-237S_Star_Winning_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "SD-237S Star Winning Gundam"
+  },
+  "HGBF-031": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/3/38/HGBF-Gundam-Portent-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521043000",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_GNW-100P_Gundam_Portent",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "GNW-100P Gundam Portent"
+  },
+  "HGBF-033": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/7/7d/HGBF-Wing-Gundam-Zero-Honoo-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521043241",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_XXXG-00W0CV_Wing_Gundam_Zero_Honoo",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "XXXG-00W0CV Wing Gundam Zero Honoo"
+  },
+  "HGBF-034": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/c/c2/HGBF-Transient-Gundam-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521043357",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_GN-9999_Transient_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "GN-9999 Transient Gundam"
+  },
+  "HGBF-035": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/7/76/HGBF-Crossbone-Gundam-X1-Full-Cloth-Type.GBFT-boxart.jpg/revision/latest?cb=20260521043520",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_XM-X1_Crossbone_Gundam_X-1_Full_Cloth_Type.GBFT",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "XM-X1 Crossbone Gundam X-1 Full Cloth Type.GBFT"
+  },
+  "HGBF-036": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/7/7a/HGBF-Gundam-THE-END-boxart.jpg/revision/latest?cb=20260521043644",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_RX-END_Gundam_The_End",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "RX-END Gundam The End"
+  },
+  "HGBF-037": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/4/4b/HGBF-Denial-Gundam-boxart.jpg/revision/latest?cb=20260521043746",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_NK-13J_Denial_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "NK-13J Denial Gundam"
+  },
+  "HGBF-039": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/c/cb/HGBF-Dom-R35-box.jpg/revision/latest/scale-to-width-down/800?cb=20200615091937",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_MS-09R-35_Dom_R35",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "MS-09R-35 Dom R35"
+  },
+  "HGBF-040": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/6/6d/HGBF-Lightning-Z-Gundam-boxart.jpg/revision/latest?cb=20260521043958",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_MSZ-006LGT_Lightning_Zeta_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "MSZ-006LGT Lightning Zeta Gundam"
+  },
+  "HGBF-041": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/4/42/SDBF-Kurenai-Musha-Red-Warrior-Amazing-boxart.jpg/revision/latest?cb=20260521044111",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_SD-9071A_%22Kurenai_Musha%22_Red_Warrior_Amazing",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "SD-9071A \"Kurenai Musha\" Red Warrior Amazing"
+  },
+  "HGBF-042": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/5/52/HGBF-Gundam-Leopard-Da-Vinci-boxart.jpg/revision/latest?cb=20260521044241",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_GT-9600-DV_Gundam_Leopard_da_Vinci",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "GT-9600-DV Gundam Leopard da Vinci"
+  },
+  "HGBF-043": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/3/32/HGBF-Kamiki-Burning-boxart.jpg/revision/latest?cb=20260521044522",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_KMK-B01_Kamiki_Burning_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "KMK-B01 Kamiki Burning Gundam"
+  },
+  "HGBF-044": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/b/b9/HGBF-Super-Fumina-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521044510",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_SF-01_Super_Fumina",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "SF-01 Super Fumina"
+  },
+  "HGBF-045": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/c/cc/HGBF-ZZII.png/revision/latest/scale-to-width-down/800?cb=20170921025051",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_MSZ-008X2_ZZII",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "MSZ-008X2 ZZII"
+  },
+  "HGBF-047": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/2/2e/HGBF-Scramble-Gundam-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521050251",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_BN-876_Scramble_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "BN-876 Scramble Gundam"
+  },
+  "HGBF-049": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/8/83/HGBF-Gundam-00-Shia-QanT-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521050657",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_GNT-0000SHIA_Gundam_00_Shia_Qan%EF%BC%BBT%EF%BC%BD",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "GNT-0000SHIA Gundam 00 Shia Qan［T］"
+  },
+  "HGBF-050": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/9/9e/HGBF-Transient-Gundam-Glacier-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521050823",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_GN-10000_Transient_Gundam_Glacier",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "GN-10000 Transient Gundam Glacier"
+  },
+  "HGBF-051": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/b/b2/HGBF-Lunagazer-Gundam-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521051630",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_GSX-40100_Lunagazer_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "GSX-40100 Lunagazer Gundam"
+  },
+  "HGBF-053": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/e/e5/HGBF-Amazing-Strike-Freedom-Gundam-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521051905",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_ZGMF-X10A-A_Amazing_Strike_Freedom_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "ZGMF-X10A-A Amazing Strike Freedom Gundam"
+  },
+  "HGBF-055": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/5/57/HGBF-Gundam-Schwarzritter-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521052147",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_NK-13S_Gundam_Schwarzritter",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "NK-13S Gundam Schwarzritter"
+  },
+  "HGBF-057": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/d/d0/HGBF-Ninpulse-Gundam-box.jpg/revision/latest/scale-to-width-down/800?cb=20181002043833",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_%E5%BF%8D%E3%83%8E%E5%8F%82_Ninpulse_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "忍ノ参 Ninpulse Gundam"
+  },
+  "HGBF-059": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/7/77/HGBF-GMGM-box.jpg/revision/latest/scale-to-width-down/800?cb=20180226024907",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_RGMGM-79_GM/GM",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "RGMGM-79 GM/GM"
+  },
+  "HGBF-061": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/e/e7/HGBF-Gundam-Lightning-Black-Warrior-box.jpg/revision/latest/scale-to-width-down/800?cb=20180228075103",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_PF-73-3BL_Gundam_Lightning_Black_Warrior",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "PF-73-3BL Gundam Lightning Black Warrior"
+  },
+  "HGBF-062": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/4/4e/HGBF-Winning-Fumina-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521053054",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_WF-01_Winning_Fumina",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "WF-01 Winning Fumina"
+  },
+  "HGBF-063": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/c/ca/HG_Reversible_Gundam_boxart.jpg/revision/latest/scale-to-width-down/800?cb=20180729145454",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_CB-9696G/C/T_Reversible_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "CB-9696G/C/T Reversible Gundam"
+  },
+  "HGBF-064": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/6/64/HGBF-Cherudim-Gundam-SAGA-Type-GBF_box.jpg/revision/latest/scale-to-width-down/800?cb=20180719141644",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_GN-006/SA_Cherudim_Gundam_SAGA_(Type_GBF)",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "GN-006/SA Cherudim Gundam SAGA Type.GBF"
+  },
+  "HGBF-065": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/2/2f/HGBF-Striker-GN-X-box.jpg/revision/latest/scale-to-width-down/800?cb=20180201174929",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_GNX-611T/G_Striker_GN-X",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "GNX-611T/G Striker GN-X"
+  },
+  "HGBF-066": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/0/00/HGBF_Build_Strike_Galaxy_Cosmos_box.jpg/revision/latest/scale-to-width-down/800?cb=20180719173021",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_GAT-X105B/GC_Build_Strike_Galaxy_Cosmos",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "GAT-X105B/GC Build Strike Galaxy Cosmos"
+  },
+  "HGBF-067": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/4/45/HGBF-Mrs-Loheng-Rinko-boxart.jpg/revision/latest/scale-to-width-down/800?cb=20260521053419",
+    "credit_url": "https://gunpla.fandom.com/wiki/HGBF_LR-01_Mrs._Loheng-rinko",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "LR-01 Mrs. Loheng-rinko"
+  },
+  "MG-BF01": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/1/14/MG_%E4%BE%8D%E3%83%8E%E5%BC%90_Sengoku_Astray_Gundam_BOX.jpg/revision/latest/scale-to-width-down/800?cb=20230809005921",
+    "credit_url": "https://gunpla.fandom.com/wiki/MG_%E4%BE%8D%E3%83%8E%E5%BC%90_Sengoku_Astray_Gundam",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "MG 侍ノ弐 Sengoku Astray Gundam"
+  },
+  "MG-BF02": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/7/76/MG-Gundam-Amazing-Red-Warrior-box.jpg/revision/latest/scale-to-width-down/800?cb=20180307041157",
+    "credit_url": "https://gunpla.fandom.com/wiki/MG_PF-78-3A_Gundam_Amazing_Red_Warrior",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "MG PF-78-3A Gundam Amazing Red Warrior"
+  },
+  "RG-BF01": {
+    "image_url": "https://static.wikia.nocookie.net/gunplabuilders/images/e/e5/RG_Build_Strike_Gundam_FP_boxart.jpg/revision/latest/scale-to-width-down/800?cb=20190902001309",
+    "credit_url": "https://gunpla.fandom.com/wiki/RG_GAT-X105B/FP_Build_Strike_Gundam_Full_Package",
+    "source_name": "Gunpla Wiki",
+    "matched_caption": "RG GAT-X105B/FP Build Strike Gundam Full Package"
+  },
+  "RG-BF01-PB": {
+    "image_url": "/static/images/kits/placeholder.svg",
+    "credit_url": "https://global.bandai-hobby.net/en-others/series/buildfighters/",
+    "source_name": "Placeholder (no verified match)",
+    "matched_caption": "Build Strike Gundam Full Package (RG System Image Color)"
+  }
+}
